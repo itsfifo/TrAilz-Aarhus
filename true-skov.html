@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>True Skov - Trailz Aarhus</title>
+
+  <!-- Fonts from Google Fonts: Karla + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400&family=Karla:wght@200;300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!--  HEADER  -->
+  <header class="header">
+    <a href="index.html" class="header-logo">
+      <img src="images/logo-top.png" alt="Trailz Aarhus logo">
+    </a>
+
+    <!-- hamburger button, only visible on phones -->
+    <button class="menu-button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav">
+      <a href="index.html#trails">Trails</a>
+      <a href="index.html#bike-down" class="bike-down-link">Bike down</a>
+      <a href="https://www.facebook.com/groups/AarhusTrailBuilders" target="_blank">Community</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="trail-page trueskov-page">
+
+    <!-- background photos -->
+    <div class="photo-bottom"><div class="bg"></div></div>
+    <div class="photo-top"><div class="bg"></div></div>
+
+    <h1 class="page-title">True Skov</h1>
+    <img class="line lines" src="images/lines-trueskov-page.svg" alt="">
+
+    <!-- seethrough box with all the info -->
+    <div class="panel">
+
+      <div class="map">
+        <iframe src="https://www.trailforks.com/widgets/trail/?trailid=987346&amp;w=100%&amp;h=350px&amp;activitytype=1&amp;map=1&amp;basemap=trailforks&amp;elevation=1&amp;photos=0&amp;title=1&amp;info=1&amp;trail_opacity=25&amp;v=2&amp;basicmap=0&amp;theme=light&amp;logo=1" title="Map of True Skov"></iframe>
+        <a class="map-credit" href="https://www.trailforks.com/trails/true-skov-mtb/" target="_blank">True Skov MTB on Trailforks</a>
+      </div>
+
+      <div class="facts">
+        <div class="fact">
+          <p class="label">Difficulty:</p>
+          <div class="signs">
+            <div class="sign sign-beginner"><span>Easy</span><img src="images/sign-beginner.svg" alt="Beginner sign"></div>
+          </div>
+          <p class="difficulty-name">Beginner</p>
+        </div>
+        <div class="fact">
+          <p class="label">Length:</p>
+          <p class="value">5.38km</p>
+        </div>
+        <div class="fact">
+          <p class="label">Condition:</p>
+          <p class="value">Open/Good</p>
+        </div>
+      </div>
+
+      <div class="notes">
+        <p>Trail suitable for both beginners and intermediate.</p>
+        <p class="space">Trail crosses walking paths - be careful</p>
+        <p class="space"><a class="youtube" href="https://www.youtube.com/watch?v=ZM60TghMbrY" target="_blank">Watch a trail ride video on YouTube</a></p>
+      </div>
+
+      <p class="description-label">Description</p>
+      <div class="description">
+        <p>New MTB track in True Skov with a focus on flow, accessibility and nature experiences. The track is laid out as beginner/easy, which gives both new and experienced mountain bikers the opportunity to enjoy a walk through the forest on a uniform and well-functioning surface. The track follows the natural course of the forest and is laid out with MTB gravel throughout the route, which provides good driving conditions all year round.</p>
+        <p>The route does not contain technical sections, drops, major climbs or alternative track choices, but instead emphasizes a smooth and predictable driving experience with good flow.</p>
+      </div>
+
+        <!-- gallery-->
+        <div class="gallery">
+          <p class="gallery-title">VIEW GALLERY</p>
+          <a class="photo-1" href="images/tgallery-1.jpg" ><img src="images/tgallery-1.jpg" alt="Trail photo 1"></a>
+          <a class="photo-2" href="images/tgallery-2.jpg" ><img src="images/tgallery-2.jpg" alt="Trail photo 2"></a>
+          <a class="photo-3" href="images/tgallery-3.jpg" ><img src="images/tgallery-3.jpg" alt="Trail photo 3"></a>
+          <a class="photo-4" href="images/tgallery-4.jpg" ><img src="images/tgallery-4.jpg" alt="Trail photo 4"></a>
+        </div>
+    </div>
+  </main>
+
+  <!--  FOOTER -->
+  <footer class="footer">
+    <img class="footer-logo" src="images/logo-top.png" alt="Trailz Aarhus logo">
+    <img class="partner-logo" src="images/partner-logo.png" alt="Erhvervsakademi Aarhus logo">
+    <p class="copyright">© 2026 Trailz Aarhus</p>
+  </footer>
+  <!-- pop-up for the gallery photos (hidden until you click a photo) -->
+  <div class="popup">
+    <span class="popup-close">&times;</span>
+    <img src="" alt="Gallery photo">
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

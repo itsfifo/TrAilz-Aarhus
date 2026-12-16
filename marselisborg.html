@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marselisborg - Trailz Aarhus</title>
+
+  <!-- Fonts from Google Fonts: Karla + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400&family=Karla:wght@200;300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!--  HEADER  -->
+  <header class="header">
+    <a href="index.html" class="header-logo">
+      <img src="images/logo-top.png" alt="Trailz Aarhus logo">
+    </a>
+
+    <!-- hamburger button, only visible on phones -->
+    <button class="menu-button" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav">
+      <a href="index.html#trails">Trails</a>
+      <a href="index.html#bike-down" class="bike-down-link">Bike down</a>
+      <a href="https://www.facebook.com/groups/AarhusTrailBuilders" target="_blank">Community</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="trail-page marselisborg-page">
+
+    <!-- background photos -->
+    <div class="photo-top"><div class="bg"></div></div>
+    <div class="photo-bottom"><div class="bg"></div></div>
+
+    <h1 class="page-title">Marselisborg</h1>
+    <img class="line lines" src="images/lines-marselisborg-page.svg" alt="">
+
+    <!-- see-through box with all the info -->
+    <div class="panel">
+
+      <div class="map">
+        <iframe src="https://www.trailforks.com/widgets/region_map/?rid=7574&amp;w=100%&amp;h=400px&amp;activitytype=1&amp;maptype=trailforks&amp;trailstyle=difficulty&amp;controls=1&amp;list=0&amp;layers=trail,labels,poi,polygon,directory,region&amp;z=11.175358384672206&amp;lat=56.090621103778005&amp;lon=10.239418064057986&amp;hideunsanctioned=0&amp;basicmap=0" title="Map of Marselisborg" allowfullscreen></iframe>
+        <a class="map-credit" href="https://www.trailforks.com/region/marselisborg/" target="_blank">Marselisborg mountain biking trails on Trailforks</a>
+      </div>
+
+      <div class="facts">
+        <div class="fact">
+          <p class="label">Difficulty:</p>
+          <div class="signs">
+            <div class="sign sign-beginner"><span>Easy</span><img src="images/sign-beginner.svg" alt="Easy sign"></div>
+            <div class="sign"><span>Intermediate</span><img src="images/sign-intermediate.svg" alt="Intermediate sign"></div>
+            <div class="sign"><span>Advanced</span><img class="advanced-img" src="images/sign-advanced.svg" alt="Advanced sign"></div>
+          </div>
+
+        </div>
+        <div class="fact">
+          <p class="label">Length:</p>
+          <p class="value">26 km</p>
+        </div>
+        <div class="fact">
+          <p class="label">Condition:</p>
+          <p class="value">Open/Good</p>
+        </div>
+      </div>
+
+      <div class="notes">
+        <p>Trail complex suitable for all skill groups.</p>
+        <p>Contains 4 advanced trails that are optional.</p>
+        <p>Trails are properly marked on site.</p>
+        <p class="space"><a class="youtube" href="https://www.youtube.com/watch?v=bO9taYb2f2k" target="_blank">Watch a trail ride video on YouTube</a></p>
+      </div>
+
+      <p class="description-label">Description</p>
+      <div class="description">
+        <p>Aarhus Trailbuilders has provided an overview of the large number of routes along the Marselisborg Sporet trail with a length of approx. 26 kilometers. The trail passes through various types of woodlands next to the sea. The level of difficulty varies from flat, easy gravel tracks to steep descents with gnarling roots and boulders.</p>
+        <p>The Marselisborg Sporet trail is maintained by the City of Aarhus and the Aarhus Trailbuilders and is therefore always prepared for use.</p>
+      </div>
+
+        <!-- gallery -->
+        <div class="gallery">
+          <p class="gallery-title">VIEW GALLERY</p>
+          <a class="photo-1" href="images/mgallery-1.jpg" ><img src="images/mgallery-1.jpg" alt="Trail photo 1"></a>
+          <a class="photo-2" href="images/mgallery-2.jpg" ><img src="images/mgallery-2.jpg" alt="Trail photo 2"></a>
+          <a class="photo-3" href="images/mgallery-3.jpg" ><img src="images/mgallery-3.jpg" alt="Trail photo 3"></a>
+          <a class="photo-4" href="images/mgallery-4.jpg" ><img src="images/mgallery-4.jpg" alt="Trail photo 4"></a>
+        </div>
+    </div>
+  </main>
+
+  <!--  FOOTER  -->
+  <footer class="footer">
+    <img class="footer-logo" src="images/logo-top.png" alt="Trailz Aarhus logo">
+    <img class="partner-logo" src="images/partner-logo.png" alt="Erhvervsakademi Aarhus logo">
+    <p class="copyright">© 2026 Trailz Aarhus</p>
+  </footer>
+  <!-- popup for the gallery photos  -->
+  <div class="popup">
+    <span class="popup-close">&times;</span>
+    <img src="" alt="Gallery photo">
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

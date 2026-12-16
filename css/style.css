@@ -1,0 +1,1417 @@
+
+
+
+/* Hello Morten this is: /*
+/*  TRAILZ AARHUS - main stylesheet */
+
+html {
+  font-size: calc(100vw / 192); /* 1920px / 192 = 10px */
+  scroll-behavior: smooth;      /* smooth scrolling for #links */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Karla", sans-serif;
+  color: #ffffff;
+  background-color: #5c432b; /* brown colour behind the photos just in case smth geoes wrong  */
+  overflow-x: hidden;        /* the trail lines go outside the screen */
+}
+
+/* cut off the trail lines that go outside the screen*/
+main {
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s, opacity 0.3s;
+}
+
+/* HEADER is same on every page */
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  height: 30.9rem;
+  padding: 4.8rem 7.1rem 0 7.1rem;
+  display: flex;
+  align-items: flex-start;
+  background: linear-gradient(to bottom, #000000 7%, rgba(0, 0, 0, 0) 81%);
+}
+
+.header-logo img {
+  width: 16.2rem;
+  height: 16.2rem;
+  transition: transform 0.3s;
+}
+
+.header-logo:hover img {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  width: 115rem;
+  margin-left: 23.3rem;
+  margin-top: 0.5rem;
+}
+
+.nav a {
+  position: relative;
+  font-size: 4rem;
+  font-weight: 300;
+}
+
+/* small green line under the link that grows on hover */
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.6rem;
+  width: 0;
+  height: 0.3rem;
+  background-color: #6ce800;
+  transition: width 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* the hamburger button is only used on phones */
+.menu-button {
+  display: none;
+}
+
+/* FOOTER same on every page */
+
+.footer {
+  position: relative;
+  z-index: 5;
+  height: 27rem;
+  margin-top: -27rem; /* lies on top of the bottom of the last photo */
+  padding: 9.5rem 7.5rem 0 6.4rem;
+  display: flex;
+  align-items: flex-start;
+  background: linear-gradient(to top, #000000 0%, rgba(0, 0, 0, 0) 90%);
+}
+
+.footer-logo {
+  width: 15rem;
+  height: 15rem;
+}
+
+.partner-logo {
+  width: 15.2rem;
+  height: 8.3rem;
+  margin-left: 5rem;
+}
+
+.copyright {
+  margin-left: auto;
+  margin-top: 3.9rem;
+  font-size: 3.2rem;
+  font-weight: 600;
+}
+
+/* BLURRED BACKGROUND PHOTOS */
+.bg-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* cuts off the blurry edges because it looked bad */
+  z-index: -1;
+}
+
+.bg {
+  position: absolute;
+  top: -3rem;
+  left: -3rem;
+  right: -3rem;
+  bottom: -3rem;
+  background-size: cover;
+  background-position: center;
+  filter: blur(1rem);
+}
+
+/* TRAIL LINES */
+
+.line {
+  position: absolute;
+  pointer-events: none; /* you can click through them and does not block others */
+}
+
+/* INDEX PAGE */
+/* hero  */
+
+.hero {
+  position: relative;
+  height: 166.8rem;
+  text-align: center;
+}
+
+.hero .bg {
+  background-image: url("../images/hero-bg.jpg");
+  filter: blur(0.7rem);
+}
+
+/* dark shadow at the top of the photo */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 108rem;
+  background: linear-gradient(to bottom, #000000, rgba(92, 67, 43, 0));
+  z-index: -1;
+}
+
+.welcome {
+  padding-top: 23.3rem;
+  font-size: 4.8rem;
+  font-weight: 200;
+}
+
+.hero-logo {
+  width: 108.3rem;
+  height: 108.4rem;
+  margin-top: 3.5rem;
+  margin-left: 36.8rem;
+}
+
+.hero-text {
+  position: relative;
+  margin-top: -5.5rem;
+  font-size: 4.8rem;
+  font-weight: 600;
+}
+
+.arrow-down {
+  display: block;
+  width: 21rem;
+  margin-top: 7.2rem;
+  margin-left: 88.4rem;
+  transition: transform 0.3s;
+}
+
+.arrow-down img {
+  width: 21rem;
+  height: 13.6rem;
+}
+
+.arrow-down:hover {
+  transform: translateY(1.5rem);
+}
+
+/* trail sections*/
+
+.trail {
+  position: relative;
+}
+
+.trail h2 {
+  font-size: 6.4rem;
+  font-weight: 600;
+}
+
+.trail-text {
+  font-size: 3.2rem;
+  font-weight: 600;
+}
+
+/* the box around a map    iframe */
+.map {
+  position: relative;
+  background-color: #ffffff;
+  border: 0.4rem solid #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.map:hover {
+  transform: scale(1.02);
+  box-shadow: 0 1rem 4rem rgba(0, 0, 0, 0.5);
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* small made with Trailforks link under the maps just so the source is clear */
+.map-credit {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.6rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1.4rem;
+  opacity: 0.7;
+}
+
+.map-credit:hover {
+  opacity: 1;
+}
+
+/* Visit trail links on the sides */
+.visit {
+  position: absolute;
+  z-index: 2;
+  font-size: 4rem;
+  font-weight: 300;
+}
+
+.visit:hover {
+  color: #6ce800;
+  transform: translateX(1.5rem);
+}
+
+.visit-line {
+  width: 53.3rem;
+  height: 13.3rem;
+}
+
+/* Hasle Bakker */
+.trail-hasle {
+  height: 144.4rem;
+}
+
+.trail-hasle .bg {
+  background-image: url("../images/hasle-bg.jpg");
+}
+
+.trail-hasle h2 {
+  padding-top: 47.6rem;
+  margin-left: 29.3rem;
+}
+
+.trail-hasle .map {
+  width: 139.7rem;
+  height: 44.9rem;
+  margin-top: 9.1rem;
+  margin-left: 33.3rem;
+}
+
+.trail-hasle .trail-text {
+  margin-top: 4.6rem;
+  margin-left: 33rem;
+}
+
+.trail-hasle .lines {
+  top: -24.6rem;
+  left: 13.6rem;
+  width: 134.4rem;
+  height: 70rem;
+}
+
+.trail-hasle .visit {
+  top: 80.6rem;
+  left: 4.3rem;
+}
+
+.trail-hasle .visit-line {
+  top: 84.6rem;
+  left: -14.4rem;
+}
+
+/* True Skov */
+.trail-trueskov {
+  height: 144rem;
+}
+
+.trail-trueskov .bg {
+  background-image: url("../images/trueskov-bg.jpg");
+  filter: blur(1.1rem);
+}
+
+.trail-trueskov h2 {
+  padding-top: 46.6rem;
+  margin-left: 34.9rem;
+}
+
+.trail-trueskov .map {
+  width: 138.1rem;
+  height: 42.9rem;
+  margin-top: 10.9rem;
+  margin-left: 18.2rem;
+}
+
+.trail-trueskov .trail-text {
+  margin-top: 2.9rem;
+  margin-left: 18.9rem;
+}
+
+.trail-trueskov .lines {
+  top: -28.9rem;
+  left: 7.6rem;
+  width: 176rem;
+  height: 84.4rem;
+}
+
+.trail-trueskov .visit {
+  top: 76.2rem;
+  left: 164.7rem;
+}
+
+.trail-trueskov .visit-line {
+  top: 82.6rem;
+  left: 148.5rem;
+}
+
+/* Marselisborg */
+.trail-marselisborg {
+  height: 192.8rem;
+}
+
+.trail-marselisborg .bg {
+  background-image: url("../images/marselisborg-bg.jpg");
+  filter: blur(1.1rem);
+}
+
+/* title and Click map to visit trail next to each other */
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  width: 116.7rem;
+  padding-top: 44.3rem;
+  margin-left: 39.6rem;
+}
+
+.map-hint {
+  font-size: 3.2rem;
+  font-weight: 300;
+}
+
+.map-hint:hover {
+  color: #6ce800;
+}
+
+.trail-marselisborg .map {
+  width: 115.6rem;
+  height: 55.7rem;
+  margin-top: 1rem;
+  margin-left: 40.7rem;
+}
+
+.trail-marselisborg .trail-text {
+  margin-top: 5.1rem;
+  margin-left: 42.7rem;
+}
+
+.trail-marselisborg .lines {
+  top: -26.4rem;
+  left: 22rem;
+  width: 149.9rem;
+  height: 70rem;
+}
+
+.trail-marselisborg .visit {
+  top: 78.4rem;
+  left: 11.7rem;
+}
+
+.trail-marselisborg .visit-line {
+  top: 82.5rem;
+  left: -6.7rem;
+}
+
+/*  go back  */
+
+/* black area under goback, behind the footer */
+.trail-marselisborg::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 18rem;
+  background-color: #000000;
+  z-index: -1;
+}
+
+.go-back {
+  position: absolute;
+  z-index: 6;
+  bottom: 18rem;
+  left: 0;
+  width: 100%;
+  height: 57.8rem;
+  padding-top: 30.8rem;
+  text-align: center;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 42%, #000000 100%);
+}
+
+.go-back a {
+  display: inline-block;
+  font-size: 6.4rem;
+  font-weight: 200;
+}
+
+.go-back img {
+  width: 21rem;
+  height: 13.6rem;
+  margin: 0 auto 3.6rem auto;
+  transform: rotate(180deg); /* the arrow points up */
+  transition: transform 0.3s;
+}
+
+.go-back a:hover img {
+  transform: rotate(180deg) translateY(1.5rem);
+}
+
+/* TRAIL SUBPAGES */
+
+.trail-page {
+  position: relative;
+  height: 216.2rem;
+  font-family: "Inter", sans-serif;
+}
+
+/* two photos: top half and bottom half */
+.photo-top,
+.photo-bottom {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.photo-top {
+  top: 0;
+  height: 112.3rem;
+}
+
+.photo-bottom {
+  top: 108.6rem;
+  bottom: 0;
+}
+
+.photo-top .bg,
+.photo-bottom .bg {
+  filter: blur(1.1rem);
+}
+
+.page-title {
+  position: absolute;
+  font-family: "Karla", sans-serif;
+  font-size: 9.6rem;
+  font-weight: 800;
+}
+
+/* the seethrough grey box */
+.panel {
+  position: absolute;
+  left: 3.7rem;
+  width: 184.7rem;
+  background-color: rgba(217, 217, 217, 0.2);
+  backdrop-filter: blur(2.5rem); /* frosted glass effect */
+}
+
+.panel .map {
+  position: absolute;
+  left: 7.7rem;
+  top: 7.7rem;
+}
+
+.panel .map:hover {
+  transform: scale(1.01);
+}
+
+/* difficulty  length  condition list */
+.facts {
+  position: absolute;
+  left: 7.7rem;
+  width: 60rem;
+}
+
+.fact {
+  display: flex;
+  align-items: center;
+  height: 8.8rem;
+}
+
+.label {
+  width: 20.4rem;
+  font-size: 3.2rem;
+  color: #dfdfdf;
+}
+
+.value {
+  font-size: 4rem;
+}
+
+.difficulty-name {
+  margin-left: 3.8rem;
+  font-size: 3.6rem;
+}
+
+/* the coloured difficulty signs */
+.signs {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.sign {
+  position: relative;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.sign span {
+  position: absolute;
+  top: -1.8rem;
+  left: 0;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.sign img {
+  width: 6.5rem;
+  height: 6.5rem;
+}
+
+.sign .advanced-img {
+  width: 9.1rem;
+  height: 8.6rem;
+}
+
+.sign-beginner img {
+  transform: rotate(6.21deg);
+}
+
+/* Hasle diffic blue square with a white curve */
+.blue-sign {
+  width: 6.5rem;
+  height: 6.5rem;
+  padding-top: 1.15rem;
+  background-color: #388ef0;
+}
+
+.blue-sign img {
+  width: 6.5rem;
+  height: 5rem;
+}
+
+/* text next to the facts + yt link */
+.notes {
+  position: absolute;
+  font-size: 3.2rem;
+  line-height: 1.21;
+}
+
+.notes p {
+  margin-bottom: 0;
+}
+
+.notes .space {
+  margin-top: 3.9rem;
+}
+
+.youtube {
+  color: #28520a;
+  text-decoration: underline;
+}
+
+.youtube:hover {
+  color: #6ce800;
+}
+
+.description-label {
+  position: absolute;
+  left: 7.7rem;
+  font-size: 3.2rem;
+  color: #c8c8c8;
+}
+
+.description {
+  position: absolute;
+  font-size: 2.8rem;
+  line-height: 1.21;
+}
+
+.description p + p {
+  margin-top: 3.4rem;
+}
+
+/*  gallery    4 photos lying on top of each other  */
+
+.gallery {
+  position: absolute;
+  width: 40.6rem;
+  height: 41.1rem;
+}
+  .popup img {
+    max-width: 92%;
+  }
+
+  .popup-close {
+    top: 1.6rem;
+    right: 2rem;
+    font-size: 4.8rem;
+  }
+.gallery-title {
+  position: absolute;
+  top: -3.9rem;
+  left: 9.1rem;
+  font-size: 2.4rem;
+  font-weight: 200;
+}
+
+.gallery a {
+  position: absolute;
+  overflow: hidden;
+  transition: transform 0.4s;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery .photo-1 { left: 0;      top: 0;      width: 33.2rem; height: 18.7rem; }
+.gallery .photo-2 { left: 1.9rem; top: 5rem;   width: 33.2rem; height: 24.9rem; }
+.gallery .photo-3 { left: 3.5rem; top: 9.8rem; width: 33.2rem; height: 28rem; }
+.gallery .photo-4 { left: 6.5rem; top: 15.5rem; width: 34.1rem; height: 25.6rem; }
+
+.gallery .photo-3 img {
+  object-position: bottom;
+}
+
+/* on hover the photos spread out like cards */
+.gallery:hover .photo-1 { transform: translate(-4rem, -2rem) rotate(-6deg); }
+.gallery:hover .photo-2 { transform: translate(-1.5rem, -0.5rem) rotate(-2deg); }
+.gallery:hover .photo-3 { transform: translate(1.5rem, 0.5rem) rotate(2deg); }
+.gallery:hover .photo-4 { transform: translate(4rem, 2rem) rotate(5deg); }
+
+/*  Hasle Bakker page  */
+
+.hasle-page .photo-top .bg {
+  background-image: url("../images/hasle-page-bg1.jpg");
+  background-position: center bottom;
+}
+
+.hasle-page .photo-bottom .bg {
+  background-image: url("../images/hasle-page-bg2.jpg");
+}
+
+.hasle-page .page-title { left: 57.5rem; top: 27.6rem; }
+.hasle-page .lines { left: 80.2rem; top: 3.7rem; width: 51.8rem; height: 54rem; }
+.hasle-page .panel { top: 52.7rem; height: 139.3rem; }
+.hasle-page .map { width: 158.3rem; height: 44.5rem; }
+.hasle-page .facts { top: 58.8rem; }
+.hasle-page .notes { left: 73.6rem; top: 62rem; width: 80.7rem; }
+.hasle-page .description-label { top: 93.5rem; }
+.hasle-page .description { left: 28.2rem; top: 93.5rem; width: 105.2rem; }
+.hasle-page .gallery { left: 140.8rem; top: 91.2rem; }
+
+/*  True Skov page  */
+
+.trueskov-page .photo-top .bg {
+  background-image: url("../images/trueskov-page-bg1.jpg");
+  background-position: center top;
+}
+
+.trueskov-page .photo-top {
+  height: 113.8rem;
+}
+
+.trueskov-page .photo-bottom {
+  top: 111.8rem;
+}
+
+.trueskov-page .photo-bottom .bg {
+  background-image: url("../images/trueskov-page-bg2.jpg");
+  background-position: center top;
+}
+
+.trueskov-page .page-title { left: 68.4rem; top: 30.9rem; }
+.trueskov-page .lines { left: 56.1rem; top: 3.8rem; width: 18.2rem; height: 61.1rem; }
+.trueskov-page .panel { top: 52.7rem; height: 139.3rem; }
+.trueskov-page .panel .map { left: 8.3rem; top: 6.6rem; width: 164.5rem; height: 48.7rem; }
+.trueskov-page .facts { top: 57.4rem; left: 8.3rem; }
+.trueskov-page .label { color: #ffffff; }
+.trueskov-page .notes { left: 75.9rem; top: 60.4rem; width: 82.4rem; }
+.trueskov-page .description-label { left: 8.3rem; top: 91rem; color: #e4e9df; }
+.trueskov-page .description { left: 28.4rem; top: 91.4rem; width: 101.2rem; }
+.trueskov-page .gallery { left: 139.4rem; top: 92.4rem; }
+
+/*  Marselisborg page  */
+
+.marselisborg-page .photo-top {
+  height: 127.3rem;
+}
+
+.marselisborg-page .photo-top .bg {
+  background-image: url("../images/marselisborg-page-bg1.jpg");
+  background-position: center bottom;
+}
+
+.marselisborg-page .photo-bottom {
+  top: 103.7rem;
+}
+
+.marselisborg-page .photo-bottom .bg {
+  background-image: url("../images/marselisborg-page-bg2.jpg");
+}
+
+.marselisborg-page .page-title { left: 56.1rem; top: 28.3rem; font-size: 12.8rem; }
+.marselisborg-page .lines { left: 37.9rem; top: 3.8rem; width: 111.9rem; height: 54.2rem; }
+.marselisborg-page .panel { top: 49rem; height: 146.5rem; }
+.marselisborg-page .panel .map { left: 8.7rem; top: 7rem; width: 164.5rem; height: 70rem; }
+.marselisborg-page .facts { top: 82rem; left: 8.7rem; }
+.marselisborg-page .label { color: #c9c9c9; }
+.marselisborg-page .notes { left: 82.2rem; top: 83.7rem; width: 99.6rem; }
+.marselisborg-page .youtube { color: #6fbd39; }
+.marselisborg-page .youtube:hover { color: #ffffff; }
+.marselisborg-page .description-label { left: 8.7rem; top: 110.9rem; color: #aeaeae; }
+.marselisborg-page .description { left: 29.4rem; top: 110.9rem; width: 107.9rem; font-size: 3.2rem; }
+.marselisborg-page .description p + p { margin-top: 0; }
+.marselisborg-page .gallery { left: 139.3rem; top: 100.7rem; }
+
+/* ABOUT PAGE */
+
+.about-page {
+  position: relative;
+  height: 216rem;
+}
+
+.about-page .photo-top {
+  height: 108rem;
+}
+
+.about-page .photo-bottom {
+  top: 108rem;
+}
+
+.about-page .photo-top .bg {
+  background-image: url("../images/about-bg1.jpg");
+}
+
+.about-page .photo-bottom .bg {
+  background-image: url("../images/about-bg2.jpg");
+}
+
+.about-logo {
+  position: absolute;
+  left: 35.6rem;
+  top: 25.1rem;
+  width: 108.3rem;
+  height: 108.4rem;
+}
+
+.about-box {
+  position: absolute;
+  left: 9.3rem;
+  top: 136.7rem;
+  width: 173.8rem;
+  height: 67rem;
+  background-color: rgba(217, 217, 217, 0.2);
+  backdrop-filter: blur(2.5rem); /* frosted glass effect */
+  font-size: 2.8rem;
+}
+
+.about-box p,
+.about-box h2 {
+  position: absolute;
+}
+
+.about-intro {
+  left: 9.1rem;
+  top: 5.9rem;
+  width: 134.9rem;
+}
+
+.about-intro strong {
+  font-size: 3.6rem;
+  font-weight: 800;
+  color: #6ce800;
+}
+
+.about-more {
+  left: 74.4rem;
+  top: 29rem;
+  width: 87.6rem;
+}
+
+.about-box h2 {
+  left: 5.2rem;
+  top: 49.9rem;
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.about-respect {
+  left: 5.2rem;
+  top: 54.6rem;
+  width: 129.9rem;
+}
+
+.about-line-1 {
+  left: 8.4rem;
+  top: 18.4rem;
+  width: 65.9rem;
+  height: 14.9rem;
+}
+
+.about-line-2 {
+  left: 135rem;
+  top: 34.3rem;
+  width: 31.9rem;
+  height: 26.9rem;
+  transform: rotate(10.95deg);
+  transform-origin: 14.6rem 14.1rem;
+}
+
+/* the about page has a smaller footer */
+.footer-small {
+  height: 17.5rem;
+  margin-top: -17.5rem;
+  padding-top: 7.5rem;
+  padding-left: 6.6rem;
+}
+
+.footer-small .footer-logo {
+  width: 7.5rem;
+  height: 7.5rem;
+}
+
+.footer-small .partner-logo {
+  width: 11.2rem;
+  height: 6.1rem;
+  margin-left: 4.2rem;
+}
+
+.footer-small .copyright {
+  margin-top: 1.9rem;
+}
+/*  gallery popup  */
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.85);
+  cursor: pointer;
+  /* hidden until it gets the class .open */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.popup.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popup img {
+  max-width: 85%;
+  max-height: 85%;
+  border: 0.4rem solid #ffffff;
+  transform: scale(0.9);
+  transition: transform 0.3s;
+}
+
+.popup.open img {
+  transform: scale(1);
+}
+
+.popup-close {
+  position: absolute;
+  top: 3rem;
+  right: 5rem;
+  font-size: 8rem;
+  line-height: 1;
+  color: #ffffff;
+}
+/*BIKE DOWN, the biker that rides down the page
+the movement itself is done in javascript with help of Ai...i know...*/
+
+.biker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  width: 12rem;
+  height: auto;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+  /* white glow so the black biker is easy to see on dark photos */
+  filter: drop-shadow(0 0 0.8rem rgba(255, 255, 255, 0.9));
+}
+
+/* class added by JavaScript while the ride is going */
+.biker.riding {
+  opacity: 1;
+}
+
+/* screens smaller than 1024px. Here 1rem is a normal 10px again, so 1.6rem = 16px*/
+
+@media (max-width: 1023px) {
+  html {
+    font-size: 10px;
+  }
+
+  body {
+    font-size: 1.6rem;
+  }
+
+  /* hide the decoration lines, bcs there is no space for them */
+  .line {
+    display: none;
+  }
+
+  /*  header with hamburger menu  */
+
+  .header {
+    height: auto;
+    padding: 1.6rem 2rem 4rem 2rem;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background: linear-gradient(to bottom, #000000 40%, rgba(0, 0, 0, 0));
+  }
+
+  .header-logo img {
+    width: 6.4rem;
+    height: 6.4rem;
+  }
+
+  .menu-button {
+    display: block;
+    width: 4.4rem;
+    height: 4.4rem;
+    padding: 1rem 0.8rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .menu-button span {
+    display: block;
+    height: 0.3rem;
+    margin-bottom: 0.6rem;
+    background-color: #ffffff;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+
+  /* the 3 lines turn into an X when the menu is open...pretty cool i think*/
+  .menu-open .menu-button span:nth-child(1) { transform: translateY(0.9rem) rotate(45deg); }
+  .menu-open .menu-button span:nth-child(2) { opacity: 0; }
+  .menu-open .menu-button span:nth-child(3) { transform: translateY(-0.9rem) rotate(-45deg); }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin: 1.6rem 0 0 0;
+    gap: 1.6rem;
+    text-align: right;
+  }
+
+  .menu-open .nav {
+    display: flex;
+  }
+
+  /* black background behind the open menu so it is easy to read */
+  .menu-open {
+    background: #000000;
+  }
+
+  .nav a {
+    font-size: 2.4rem;
+  }
+
+  .biker {
+    width: 6rem;
+  }
+
+  /*  footer  */
+
+  .footer,
+  .footer-small {
+    height: auto;
+    margin-top: 0;
+    padding: 2.4rem 2rem;
+    flex-wrap: wrap;
+    align-items: center;
+    background: #000000;
+  }
+
+  .footer-logo,
+  .footer-small .footer-logo {
+    width: 6rem;
+    height: 6rem;
+  }
+
+  .partner-logo,
+  .footer-small .partner-logo {
+    width: 8.8rem;
+    height: 4.8rem;
+    margin-left: 2rem;
+  }
+
+  .copyright,
+  .footer-small .copyright {
+    margin-top: 0;
+    font-size: 1.4rem;
+  }
+
+  /*  index  */
+
+  .hero {
+    height: auto;
+    padding: 12rem 2rem 6rem 2rem;
+  }
+
+  .hero::after {
+    height: 50%;
+  }
+
+  .welcome {
+    padding-top: 0;
+    font-size: 2.4rem;
+  }
+
+  .hero-logo {
+    width: 100%;
+    max-width: 40rem;
+    height: auto;
+    margin: 1.6rem auto 0 auto;
+  }
+
+  .hero-text {
+    margin-top: 1.6rem;
+    font-size: 2.2rem;
+  }
+
+  .arrow-down {
+    width: 8rem;
+    margin: 2.4rem auto 0 auto;
+  }
+
+  .arrow-down img {
+    width: 8rem;
+    height: 5.2rem;
+  }
+
+  .trail-hasle,
+  .trail-trueskov,
+  .trail-marselisborg {
+    height: auto;
+    padding: 6rem 2rem;
+  }
+
+  .trail-hasle h2,
+  .trail-trueskov h2,
+  .title-row {
+    padding-top: 0;
+    margin-left: 0;
+  }
+
+  .trail h2 {
+    font-size: 3.2rem;
+  }
+
+  .title-row {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .map-hint {
+    font-size: 1.6rem;
+  }
+
+  .trail .map,
+  .trail-hasle .map,
+  .trail-trueskov .map,
+  .trail-marselisborg .map {
+    width: 100%;
+    height: 35rem;
+    margin: 1.6rem 0 0 0;
+  }
+
+  .map:hover {
+    transform: none;
+  }
+
+  .trail-hasle .trail-text,
+  .trail-trueskov .trail-text,
+  .trail-marselisborg .trail-text {
+    margin: 3.2rem 0 0 0;
+    font-size: 1.8rem;
+  }
+
+  /* isit trail becomes a normal button under the text */
+  .trail .visit,
+  .trail-hasle .visit,
+  .trail-trueskov .visit,
+  .trail-marselisborg .visit {
+    position: static;
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1rem 2.4rem;
+    border: 0.2rem solid #ffffff;
+    border-radius: 3rem;
+    font-size: 2rem;
+    font-weight: 400;
+  }
+
+  .visit:hover {
+    transform: none;
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  .trail-marselisborg {
+    padding-bottom: 0;
+  }
+
+  .trail-marselisborg::after {
+    display: none;
+  }
+
+  .go-back {
+    position: static;
+    width: auto;
+    margin-left: -2rem;
+    margin-right: -2rem;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #000000);
+    height: auto;
+    margin-top: 4rem;
+    padding: 4rem 0 6rem 0;
+  }
+
+  .go-back a {
+    font-size: 2.8rem;
+  }
+
+  .go-back img {
+    width: 8rem;
+    height: 5.2rem;
+    margin-bottom: 1.6rem;
+  }
+
+  /*  trail subpages  */
+
+  .trail-page,
+  .about-page {
+    height: auto;
+    padding: 13rem 2rem 4rem 2rem;
+  }
+
+  .photo-top,
+  .trueskov-page .photo-top,
+  .marselisborg-page .photo-top,
+  .about-page .photo-top {
+    height: 60%;
+  }
+
+  .photo-bottom,
+  .trueskov-page .photo-bottom,
+  .marselisborg-page .photo-bottom,
+  .about-page .photo-bottom {
+    top: 55%;
+  }
+
+  /* everything goes back to the normal order, one under the other.
+     .trail-page is added in front so these rules are stronger
+     than the desktop rules for each page like .hasle-page .notes */
+  .trail-page .page-title,
+  .trail-page .panel,
+  .trail-page .panel .map,
+  .trail-page .facts,
+  .trail-page .notes,
+  .trail-page .description-label,
+  .trail-page .description,
+  .about-page .about-logo,
+  .about-page .about-box,
+  .about-page .about-box p,
+  .about-page .about-box h2 {
+    position: static;
+    width: auto;
+    height: auto;
+  }
+
+  .trail-page .page-title {
+    margin-bottom: 2.4rem;
+    font-size: 4rem;
+    text-align: center;
+    text-shadow: 0 0.2rem 1.2rem rgba(0, 0, 0, 0.6);
+  }
+
+  .panel {
+    padding: 1.6rem;
+  }
+
+  .trail-page .panel .map {
+    position: relative; /* so the Trailforks link stays under the map */
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: 35rem;
+  }
+
+  .signs {
+    gap: 2.4rem;
+  }
+
+  .panel .map:hover {
+    transform: none;
+  }
+
+  .facts {
+    margin-top: 5rem;
+  }
+
+  .fact {
+    height: auto;
+    min-height: 6rem;
+  }
+
+  .label {
+    width: 11rem;
+    font-size: 1.6rem;
+  }
+
+  .value,
+  .difficulty-name {
+    font-size: 2rem;
+  }
+
+  .difficulty-name {
+    margin-left: 1.6rem;
+  }
+
+  .sign img,
+  .blue-sign {
+    width: 4.4rem;
+    height: 4.4rem;
+  }
+
+  .blue-sign {
+    padding-top: 0.8rem;
+  }
+
+  .blue-sign img {
+    width: 4.4rem;
+    height: 3.4rem;
+  }
+
+  .sign .advanced-img {
+    width: 6.2rem;
+    height: 5.8rem;
+  }
+
+  .sign span {
+    font-size: 1rem;
+  }
+
+  .notes,
+  .marselisborg-page .notes {
+    margin-top: 2.4rem;
+    font-size: 1.8rem;
+  }
+
+  .notes .space {
+    margin-top: 1.6rem;
+  }
+
+  .description-label {
+    margin-top: 3.2rem;
+    font-size: 1.6rem;
+  }
+
+  .description,
+  .marselisborg-page .description {
+    margin-top: 0.8rem;
+    font-size: 1.6rem;
+    line-height: 1.5;
+  }
+
+  .description p + p {
+    margin-top: 1.6rem;
+  }
+
+  .trail-page .gallery {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 26rem;
+    height: 26rem;
+    margin: 6rem auto 2rem auto;
+  }
+
+  .gallery-title {
+    top: -3rem;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 1.6rem;
+  }
+
+  .gallery .photo-1 { left: 0;      top: 0;     width: 21rem; height: 12rem; }
+  .gallery .photo-2 { left: 1.2rem; top: 3.2rem; width: 21rem; height: 15.8rem; }
+  .gallery .photo-3 { left: 2.2rem; top: 6.2rem; width: 21rem; height: 17.7rem; }
+  .gallery .photo-4 { left: 4.1rem; top: 9.8rem; width: 21.6rem; height: 16.2rem; }
+
+  /*  about  */
+
+  .about-logo {
+    display: block;
+    width: 100%;
+    max-width: 40rem;
+    height: auto;
+    margin: 0 auto 4rem auto;
+  }
+
+  .about-box {
+    padding: 2.4rem 2rem;
+    font-size: 1.6rem;
+    line-height: 1.5;
+  }
+
+  .about-intro strong {
+    font-size: 2.2rem;
+  }
+
+  .about-more,
+  .about-respect {
+    margin-top: 1.6rem;
+  }
+
+  .about-box h2 {
+    margin-top: 3.2rem;
+    font-size: 2.4rem;
+  }
+}
+
+/* thats all from this veeeeeery long stylesheet, but thanks for attention, it was hard... */
