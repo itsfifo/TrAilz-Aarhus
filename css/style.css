@@ -396,15 +396,6 @@ a {
   margin-left: 39.6rem;
 }
 
-.map-hint {
-  font-size: 3.2rem;
-  font-weight: 300;
-}
-
-.map-hint:hover {
-  color: #6ce800;
-}
-
 .trail-marselisborg .map {
   width: 115.6rem;
   height: 55.7rem;
